@@ -1,0 +1,51 @@
+`<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Career Compass • Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">⚡</span>
+        <span class="brand-name">Career Compass</span>
+      </div>
+      <nav class="nav">
+        <button type="button" class="btn sm" data-theme-toggle aria-label="Toggle theme">🌙</button>
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="login.html" class="btn sm">Login</a>
+        <a href="signup.html" class="btn primary sm">Sign up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Career Compass</h1>
+        <p>Log in to your account or create a new one to get started.</p>
+        <div class="cta-buttons"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> SIH-25. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    // Always redirect to home.html when opening the website
+    window.location.replace('home.html');
+  </script>
+</body>
+</html>
